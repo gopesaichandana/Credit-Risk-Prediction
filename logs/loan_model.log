@@ -1,0 +1,23 @@
+2026-09-30 14:37:36,041 - INFO - ==========================================
+2026-09-30 14:37:36,042 - INFO - Loan Pipeline Started
+2026-09-30 14:37:36,042 - INFO - ==========================================
+2026-09-30 14:37:36,042 - INFO - Loading dataset from: artifacts/data/raw/loan_guard_dataset.csv
+2026-09-30 14:37:36,079 - INFO - Handling duplicate records
+2026-09-30 14:37:36,091 - INFO - Handling missing values
+2026-09-30 14:37:36,110 - INFO - Starting Full EDA Execution
+2026-09-30 14:37:36,110 - INFO - Generating Univariate Numerical Distributions
+2026-09-30 14:37:38,851 - INFO - Saved numerical univariate chart to artifacts/visuals\Univariate Analysis - Numerical Variables Distribution.png
+2026-09-30 14:37:38,852 - INFO - Generating Univariate Categorical Composition
+2026-09-30 14:37:39,259 - INFO - Saved categorical univariate chart to artifacts/visuals\Univariate Analysis - Categorical Variables Composition.png
+2026-09-30 14:37:39,259 - INFO - Generating Bivariate Boxplots against Loan_Default
+2026-09-30 14:37:41,704 - INFO - Saved numerical bivariate boxplots to artifacts/visuals\BI-Variate Analysis - Numerical Variables vs Target Variable Distribution.png
+2026-09-30 14:37:41,705 - INFO - Generating Bivariate Stacked Bars against Loan_Default
+2026-09-30 14:37:42,451 - INFO - Saved categorical bivariate stacked bars to artifacts/visuals\BI-Variate Analysis - Categorical Variables vs Target Variable Distribution.png
+2026-09-30 14:37:42,451 - INFO - Full EDA Execution Completed Successfully
+2026-09-30 14:37:42,451 - INFO - Splitting features and target
+2026-09-30 14:37:42,452 - INFO - Encoding categorical variables
+2026-09-30 14:37:42,459 - INFO - Train-test split
+2026-09-30 14:37:42,557 - INFO - Training Random Forest model
+2026-09-30 14:37:44,087 - INFO - Making predictions and evaluating
+2026-09-30 14:37:44,140 - INFO - Saving model artifact to: artifacts/models/loan_rf_model.joblib
+2026-09-30 14:37:44,198 - INFO - Pipeline completed successfully
